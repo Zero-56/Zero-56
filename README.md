@@ -19,8 +19,8 @@ I like taking things apart (literally — ask me about my volunteer electronics 
 | Project | Description | Status |
 |---|---|---|
 | 🐛 [**Desert Crawler**](https://github.com/Zero-56/desert-crawler) | Team-built survival game — LibGDX, ECS architecture, procedural desert world | ✅ Live |
-| 🎵 [**STM8 Metronome**]([./stm8-metronome](https://github.com/Zero-56/Assembly-pseudo-metronome)) | Fully interrupt-driven metronome, built in raw STM8 assembly | ✅ Live |
-| 🧊 [**Smart Fridge Manager**]([./smortfridge-ui](https://github.com/Zero-56/smortfridge-ui)) | JavaFX UI + DB layer for a smart fridge/pantry system, with AI recipe generation | ✅ Live |
+| 🎵 [**STM8 Metronome**]((https://github.com/Zero-56/Assembly-pseudo-metronome)) | Fully interrupt-driven metronome, built in raw STM8 assembly | ✅ Live |
+| 🧊 [**Smart Fridge Manager**]((https://github.com/Zero-56/smortfridge-ui)) | JavaFX UI + DB layer for a smart fridge/pantry system, with AI recipe generation | ✅ Live |
 | 🥫 **Smart Pantry IoT Device** | Self-designed PCB + monitoring system for tracking pantry inventory | 🚧 Under construction |
 | 🎨 **MS Paint in Verilog** | A working simplified MS Paint clone built on a PYNQ-Z2 FPGA board | 🚧 Under construction |
 | 🛰️ **Septentrio Internship Projects** | Hardware/software modularity for GPS systems | 🚧 Coming soon |
